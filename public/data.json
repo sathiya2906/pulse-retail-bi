@@ -1,0 +1,112 @@
+{
+  "kpis": {
+    "total_mrr": 84410,
+    "invoices": 1200,
+    "avg_arpu": 70.34,
+    "churn_pct": 5.33
+  },
+  "monthly": [
+    {
+      "month": "2026-01",
+      "mrr": 7860,
+      "churn_rate": 5.0
+    },
+    {
+      "month": "2026-02",
+      "mrr": 6710,
+      "churn_rate": 5.0
+    },
+    {
+      "month": "2026-03",
+      "mrr": 6830,
+      "churn_rate": 4.0
+    },
+    {
+      "month": "2026-04",
+      "mrr": 7170,
+      "churn_rate": 7.0
+    },
+    {
+      "month": "2026-05",
+      "mrr": 6500,
+      "churn_rate": 7.0
+    },
+    {
+      "month": "2026-06",
+      "mrr": 5900,
+      "churn_rate": 8.0
+    },
+    {
+      "month": "2026-07",
+      "mrr": 7630,
+      "churn_rate": 6.0
+    },
+    {
+      "month": "2026-08",
+      "mrr": 7670,
+      "churn_rate": 6.0
+    },
+    {
+      "month": "2026-09",
+      "mrr": 6910,
+      "churn_rate": 1.0
+    },
+    {
+      "month": "2026-10",
+      "mrr": 6610,
+      "churn_rate": 9.0
+    },
+    {
+      "month": "2026-11",
+      "mrr": 7060,
+      "churn_rate": 1.0
+    },
+    {
+      "month": "2026-12",
+      "mrr": 7560,
+      "churn_rate": 5.0
+    }
+  ],
+  "by_plan": [
+    {
+      "plan": "Team",
+      "mrr": 34427,
+      "count": 173,
+      "churn_rate": 2.31
+    },
+    {
+      "plan": "Pro",
+      "mrr": 31916,
+      "count": 404,
+      "churn_rate": 1.73
+    },
+    {
+      "plan": "Starter",
+      "mrr": 18067,
+      "count": 623,
+      "churn_rate": 8.51
+    }
+  ],
+  "by_region": [
+    {
+      "region": "India",
+      "mrr": 32359,
+      "count": 451
+    },
+    {
+      "region": "US",
+      "mrr": 23885,
+      "count": 345
+    },
+    {
+      "region": "Europe",
+      "mrr": 17350,
+      "count": 250
+    },
+    {
+      "region": "APAC",
+      "mrr": 10816,
+      "count": 154
+    }
+  ]
+}

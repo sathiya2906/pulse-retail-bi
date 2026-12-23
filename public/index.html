@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulse Retail &amp; SaaS BI Dashboard</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="tag">SYNTHETIC SAAS ANALYTICS · SQLITE ETL</p>
+      <h1>Pulse BI Overview</h1>
+      <p class="sub">Reproducible 1,200-invoice cohort, plan mix, and regional MRR breakdown.</p>
+    </header>
+    <section id="kpis" class="kpi-grid"></section>
+    <section class="panel">
+      <h2>Monthly MRR &amp; Churn Rate</h2>
+      <div id="monthlyChart" class="bar-chart"></div>
+    </section>
+    <section class="two-col">
+      <div class="panel"><h2>Plan Breakdown</h2><table id="planTable"></table></div>
+      <div class="panel"><h2>Regional Mix</h2><table id="regionTable"></table></div>
+    </section>
+    <footer>Zero-dependency static dashboard · Built by Sathiyapriya S</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
